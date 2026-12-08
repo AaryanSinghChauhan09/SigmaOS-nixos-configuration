@@ -3,7 +3,7 @@ name = "SigmaOS-nixos-configuration"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS nixos-configuration component - declarative_config"
+description = "SigmaOS nixos-configuration component - backend dispatch"
 
 [lib]
 name = "nixos_configuration"
