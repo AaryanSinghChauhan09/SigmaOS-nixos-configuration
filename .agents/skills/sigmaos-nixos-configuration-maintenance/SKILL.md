@@ -1,6 +1,6 @@
 ---
 name: sigmaos-nixos-configuration-maintenance
-description: Maintain SigmaOS-nixos-configuration (system): NixOS Configuration
+description: "Maintain SigmaOS-nixos-configuration (system): NixOS Configuration"
 ---
 
 # SigmaOS-nixos-configuration Maintenance & Parity Skill
