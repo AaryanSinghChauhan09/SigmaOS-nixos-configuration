@@ -7,7 +7,7 @@ description = "NixOS Configuration"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-nixos-configuration"]
 depends_on = []
 
 [maturity]
