@@ -4,7 +4,7 @@ NixOS Configuration
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-nixos-configuration`
 - **Maturity:** Implemented
 - **Language:** rust
 
