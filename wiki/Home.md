@@ -1,10 +1,10 @@
 # SigmaOS-nixos-configuration
 
-NixOS Configuration
+NixOS configuration model + backend dispatch.
 
 ## Overview
 
-`SigmaOS-nixos-configuration` — NixOS Configuration. It follows the fleet-wide
+`SigmaOS-nixos-configuration` — NixOS configuration model + backend dispatch.. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

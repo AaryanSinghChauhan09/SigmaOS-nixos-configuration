@@ -1,6 +1,6 @@
 # SigmaOS-nixos-configuration Component Wiki
 
-NixOS Configuration
+NixOS configuration model + backend dispatch.
 
 ## Component contract
 

@@ -1,6 +1,6 @@
 # SigmaOS-nixos-configuration
 
-- **Description:** NixOS Configuration
+- **Description:** NixOS configuration model + backend dispatch.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~583 non-empty LOC
 - **Tests:** `tests/` present

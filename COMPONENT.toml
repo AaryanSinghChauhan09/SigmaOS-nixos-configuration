@@ -3,7 +3,7 @@ name = "SigmaOS-nixos-configuration"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "NixOS Configuration"
+description = "NixOS configuration model + backend dispatch."
 upstream = []
 
 [contract]

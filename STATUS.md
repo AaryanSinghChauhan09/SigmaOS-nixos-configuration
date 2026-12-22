@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** NixOS Configuration
+- **Description:** NixOS configuration model + backend dispatch.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-nixos-configuration` · Version `0.1.0` · Kind `declarative_config` · Category `Declarative Config`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

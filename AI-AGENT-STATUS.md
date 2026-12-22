@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-nixos-configuration
-- **Description:** NixOS Configuration
+- **Description:** NixOS configuration model + backend dispatch.
 - **Implementation:** Rust — 3 source file(s), ~606 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
