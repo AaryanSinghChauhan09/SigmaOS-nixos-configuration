@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: NixOS configuration model + backend dispatch.
- NixOS configuration model + backend dispatch.
+ SigmaOS component: NixOS configuration model + backend dispatch.
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
