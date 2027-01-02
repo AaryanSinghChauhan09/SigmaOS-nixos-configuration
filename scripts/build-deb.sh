@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-nixos-configuration"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_nixos_configuration" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-nixos-configuration" \
         "${STAGE}/usr/bin/sigmaos-nixos-configuration"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-nixos-configuration/copyright"
