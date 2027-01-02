@@ -1,0 +1,1 @@
+**SigmaOS-nixos-configuration** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-nixos-configuration) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-nixos-configuration/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
