@@ -1,6 +1,7 @@
 ## SigmaOS-nixos-configuration
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-nixos-configuration — Development Plan
 - [nixos-configuration_Wiki](nixos-configuration_Wiki.md) — SigmaOS-nixos-configuration Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-nixos-configuration — Regression Matrix
 - [SIGMAOS-NIXOS-CONFIGURATION_Wiki](SIGMAOS-NIXOS-CONFIGURATION_Wiki.md) — SigmaOS-SigmaOS-nixos-configuration Component Wiki
